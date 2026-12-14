@@ -1,7 +1,12 @@
 # count-primes-fast
 
-Batched prime-range counter for make.fun's "Count Primes, Fast" bounty
-(u-kin-count-primes-fast-fastest-python-program-35bb596d).
+[![Count Primes, Fast](https://make.fun/badge/u-kin-count-primes-fast-fastest-python-program-35bb596d.svg)](https://make.fun/bounty/u-kin-count-primes-fast-fastest-python-program-35bb596d)
+[![rank](https://make.fun/badge/u-kin-count-primes-fast-fastest-python-program-35bb596d/chrisspankroy/count-primes-fast/rank.svg)](https://make.fun/bounty/u-kin-count-primes-fast-fastest-python-program-35bb596d)
+[![reward](https://make.fun/badge/u-kin-count-primes-fast-fastest-python-program-35bb596d/chrisspankroy/count-primes-fast/reward.svg)](https://make.fun/bounty/u-kin-count-primes-fast-fastest-python-program-35bb596d)
+
+Batched prime-range counter for make.fun's "Count Primes, Fast" bounty -
+see [the bounty page](https://make.fun/bounty/u-kin-count-primes-fast-fastest-python-program-35bb596d)
+on make.fun (u-kin-count-primes-fast-fastest-python-program-35bb596d).
 
 Reads `/input/<id>.in` (one to ten ranges `a b`, both ends included, values up to
 999,999,999,999, at most 3,000,000 numbers per test) and writes one line per range
